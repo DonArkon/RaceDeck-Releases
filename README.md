@@ -1,10 +1,10 @@
 # RaceDeck – Releases
 
-Hier liegen die fertigen Installer von **RaceDeck** für Tester, dazu die Dateien, mit denen sich ein installiertes RaceDeck selbst aktualisiert (`latest.yml`, `*.blockmap`). Der Code von RaceDeck ist nicht öffentlich und liegt nicht in diesem Repo.
+This repo holds the finished **RaceDeck** installers for testers, plus the files an installed RaceDeck uses to update itself (`latest.yml`, `*.blockmap`). The RaceDeck code is not public and is not in this repo.
 
-- **Herunterladen:** unter [Releases](https://github.com/DonArkon/RaceDeck-Releases/releases) die Datei `RaceDeck-Setup-<version>.exe` der neuesten Beta.
-- **Windows-Warnung:** Der Installer ist noch nicht signiert. Windows (SmartScreen) warnt deshalb beim Start; „Weitere Informationen“ → „Trotzdem ausführen“.
-- **Updates:** Ein installiertes RaceDeck holt neue Betas von hier selbst.
-- **Anleitung für Tester:** [ANLEITUNG.md](ANLEITUNG.md)
+- **Download:** under [Releases](https://github.com/DonArkon/RaceDeck-Releases/releases), the file `RaceDeck-Setup-<version>.exe` of the newest beta.
+- **Windows warning:** The installer is not signed yet, so Windows (SmartScreen) warns when you start it: "More info" → "Run anyway".
+- **Updates:** An installed RaceDeck fetches new betas from here by itself.
+- **Guide for testers:** [GUIDE.md](GUIDE.md)
 
-Alle Versionen sind Betas (`0.x.y-beta.n`) und als Pre-release markiert. Bis auf Weiteres gibt es Installer nur für Windows.
+All versions are betas (`0.x.y-beta.n`) and marked as pre-release. Until further notice, installers are only available for Windows.
