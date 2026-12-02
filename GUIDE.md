@@ -13,7 +13,9 @@ RaceDeck runs on Windows 10 and 11 (64-bit). There are no betas for testing on m
 
 ## Updates
 
-Shortly after starting and then every four hours, RaceDeck checks by itself for a new beta and downloads it in the background, never while an attempt is running. When an update is ready, the status bar shows "Update ready" at the bottom right. Clicking it opens "About RaceDeck" with two options:
+At the start and then every four hours, RaceDeck checks by itself for a new beta and downloads it in the background, never while an attempt is running.
+
+If the check at the start finds a newer version, RaceDeck asks: **Install now** downloads the update and restarts into the new version, **Later** installs it the next time RaceDeck is closed. The later checks do not ask. When an update is ready, the status bar shows "Update ready" at the bottom right. Clicking it opens "About RaceDeck" with two options:
 
 - **Restart and install now:** RaceDeck closes, installs the update and restarts.
 - **On next quit:** The update is installed the next time RaceDeck is closed.
